@@ -10,6 +10,7 @@
   <meta property="og:description" content="Kotlin, Jetpack Compose and clean architecture. Previously at MobiKwik and Wiom.">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="projects.css">
   <script>
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -88,61 +89,33 @@
     <section class="wrap" id="projects">
       <h2>Selected projects</h2>
 
-      <div class="grid">
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for Wiom booking journey"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>Wiom booking journey</h3>
-            <p>Customer onboarding and booking flow, rebuilt end to end with offline fallbacks and local caching.</p>
-            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>MVVM</li></ul>
-          </div>
-        </article>
+      <article class="project">
+        <div class="info">
+          <h3>Quillmind <span class="meta">(PocketMind)</span></h3>
+          <p>An offline AI assistant for Android and iOS. Runs an LLM fully on the device for private chat, and answers questions from your own PDFs and notes with cited sources using local retrieval.</p>
+          <ul class="tags"><li>Kotlin Multiplatform</li><li>Compose Multiplatform</li><li>llama.cpp</li><li>On-device LLM</li><li>Local RAG</li></ul>
+          <p class="links"><a href="https://github.com/AAKASHO/PocketMind" target="_blank" rel="noopener">Source on GitHub</a></p>
+        </div>
+        <div class="gallery" aria-label="Quillmind screenshots">
+          <img src="quillmind-1.jpg" alt="Quillmind home screen: private AI that runs on your phone" loading="lazy">
+          <img src="quillmind-2.jpg" alt="Quillmind answering a question about your documents with a citation" loading="lazy">
+          <img src="quillmind-3.jpg" alt="Quillmind library for importing PDFs and writing notes" loading="lazy">
+          <img src="quillmind-4.jpg" alt="Quillmind models screen for downloading offline models" loading="lazy">
+          <img src="quillmind-5.jpg" alt="Quillmind benchmark screen measuring speed on the device" loading="lazy">
+        </div>
+      </article>
 
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for MobiKwik recharge"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>MobiKwik prepaid recharge</h3>
-            <p>Revamped recharge module with live API caching and a static JSON fallback for resilience.</p>
-            <ul class="tags"><li>Kotlin</li><li>Retrofit</li><li>SharedPreferences</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for Smart Expense Tracker"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>Smart Expense Tracker</h3>
-            <p>Personal expense tracking app built to learn Android architecture the proper way.</p>
-            <ul class="tags"><li>Kotlin</li><li>Room</li><li>MVVM</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for Chat App"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>Chat App</h3>
-            <p>Personal messaging app project exploring real-time UI and state handling.</p>
-            <ul class="tags"><li>Android</li><li>Kotlin</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for ChatGPT Clone"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>ChatGPT Clone</h3>
-            <p>Conversational AI client app built as a hands-on project with an LLM backend.</p>
-            <ul class="tags"><li>Android</li><li>Kotlin</li></ul>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="shot" role="img" aria-label="Screenshot placeholder for Real Estate Website"><span>Add screenshot</span></div>
-          <div class="body">
-            <h3>Real Estate Website</h3>
-            <p>Property listing website built as a personal full-stack project.</p>
-            <ul class="tags"><li>Web</li></ul>
-          </div>
-        </article>
-      </div>
+      <article class="project">
+        <div class="info">
+          <h3>Smart Expense Tracker</h3>
+          <p>An expense tracking app built to learn Android architecture the proper way, with local storage and a clean MVVM structure.</p>
+          <ul class="tags"><li>Kotlin</li><li>Room</li><li>MVVM</li><li>XML</li></ul>
+          <p class="links"><a href="https://github.com/AAKASHO/smart_expanse_xml" target="_blank" rel="noopener">Source on GitHub</a></p>
+        </div>
+        <div class="gallery" aria-label="Smart Expense Tracker screenshots">
+          <div class="empty">Screenshots coming soon</div>
+        </div>
+      </article>
     </section>
 
     <section class="wrap" id="skills">
