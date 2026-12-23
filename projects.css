@@ -1,0 +1,10 @@
+.project { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; margin-bottom: 22px; box-shadow: var(--shadow); }
+.project .info { padding: 24px 26px 6px; }
+.project .info p { color: var(--muted); margin: 8px 0 14px; max-width: 680px; }
+.project .links { margin: 16px 0 0; }
+.project .links a { color: var(--accent); font-weight: 600; font-size: 14px; margin-right: 16px; text-decoration: none; }
+.project .links a:hover { text-decoration: underline; }
+.gallery { display: flex; gap: 14px; overflow-x: auto; padding: 14px 26px 26px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.gallery img { flex: none; height: 400px; width: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--accent-soft); }
+.gallery .empty { flex: none; width: 100%; min-height: 160px; border: 1px dashed var(--line); border-radius: 16px; display: grid; place-items: center; color: var(--muted); font-size: 14px; background: linear-gradient(135deg, var(--accent-soft), var(--bg)); }
+@media (max-width: 560px) { .gallery img { height: 320px; } }
