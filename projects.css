@@ -8,3 +8,7 @@
 .gallery img { flex: none; height: 400px; width: auto; border-radius: 16px; border: 1px solid var(--line); scroll-snap-align: start; background: var(--accent-soft); }
 .gallery .empty { flex: none; width: 100%; min-height: 160px; border: 1px dashed var(--line); border-radius: 16px; display: grid; place-items: center; color: var(--muted); font-size: 14px; background: linear-gradient(135deg, var(--accent-soft), var(--bg)); }
 @media (max-width: 560px) { .gallery img { height: 320px; } }
+
+/* gallery: keep left/right breathing room under scroll-snap */
+.gallery{scroll-padding-inline:26px}
+.gallery::after{content:"";flex:0 0 12px}
